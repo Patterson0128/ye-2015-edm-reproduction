@@ -1,0 +1,12 @@
+Notebook cells: 34
+Notebook size: 103,713 bytes
+pnas_anaconda_core.py syntax: OK
+Notebook JSON: OK, 34 cells
+sockeye_ret_data.csv: 60 rows x 2 columns
+sockeye_data.csv: 567 rows x 7 columns
+env_data.csv: 66 rows x 13 columns
+Notebook execution smoke test: PASSED
+- Executed all cells with 5,000 direct posterior draws.
+- Aggregate permutation test disabled for the smoke test.
+- All 18 main Table 1 rows passed configured validation tolerances.
+- Simple EDM, multivariate EDM, standard Ricker, extended Ricker, comparison tests, CCM table, and figures completed without error.

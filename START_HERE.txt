@@ -1,0 +1,12 @@
+PNAS ANACONDA/JUPYTER REPRODUCTION
+
+1. Open Anaconda Prompt or Terminal.
+2. cd into this folder.
+3. conda env create -f environment.yml
+4. conda activate pnas-edm-reproduction
+5. python -m ipykernel install --user --name pnas-edm-reproduction --display-name "Python (PNAS EDM reproduction)"
+6. jupyter lab
+7. Open PNAS_Anaconda_Complete_Reproduction.ipynb.
+8. Select the PNAS kernel and Run All Cells.
+
+No JAGS or PyJAGS installation is needed.

@@ -1,0 +1,9 @@
+comparison,performance_measure,test_type,test_statistic,df,p_value
+simple EDM vs. Ricker,rho,t,2.380714999628657,492.0,0.008829389713826963
+simple EDM vs. Ricker,MAE,paired t,-1.0024860121900467,493.0,0.1583003502151356
+multivariate EDM vs. extended Ricker,rho,t,3.1858689027010554,492.0,0.0007674265250492418
+multivariate EDM vs. extended Ricker,MAE,paired t,-4.084623132631846,493.0,2.5758428096479364e-05
+extended Ricker vs. Ricker,rho,t,1.7657392197309294,492.0,0.03902989517559263
+extended Ricker vs. Ricker,MAE,paired t,-0.9934191404123662,493.0,0.1604965318980906
+multivariate EDM vs. simple EDM,rho,t,3.5560753525131887,492.0,0.00020641225199435898
+multivariate EDM vs. simple EDM,MAE,paired t,-5.145188361729332,493.0,1.9324610872394713e-07

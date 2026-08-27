@@ -1,0 +1,19 @@
+stock,model,predictors,N,rho,MAE
+Birkenhead,Ricker,"S, ET_jun",57,-0.111,0.251
+Birkenhead,EDM,S,57,0.156,0.259
+Chilko,Ricker,"S, ET_may",57,0.268,0.825
+Chilko,EDM,S,57,0.264,0.839
+Early Stuart,Ricker,"S, ET_apr",57,0.737,0.172
+Early Stuart,EDM,"S, D_apr, D_jun",57,0.878,0.14
+Late Shuswap,Ricker,"S, ET_jun",57,0.875,0.842
+Late Shuswap,EDM,"S, D_may, PT_jul",57,0.923,0.821
+Late Stuart,Ricker,"S, D_jun",56,0.552,0.423
+Late Stuart,EDM,"S, D_jun, ET_apr",56,0.783,0.25
+Quesnel,Ricker,"S, ET_jun",57,0.387,2.057
+Quesnel,EDM,"S, PT_may, PDO_win",57,0.861,0.729
+Seymour,Ricker,"S, PT_apr",57,0.571,0.076
+Seymour,EDM,"S, PT_jul",57,0.734,0.065
+Stellako,Ricker,"S, ET_may",57,0.191,0.25
+Stellako,EDM,"S, PT_apr, PDO_win",57,0.531,0.217
+Weaver,Ricker,"S, PDO_win",39,-0.094,0.215
+Weaver,EDM,"S, D_apr, D_may",39,0.573,0.176
